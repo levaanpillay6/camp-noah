@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camp Noah</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">Camp Noah</div>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#rates">Rates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search..." />
+      <button id="searchBtn">🔍</button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Welcome to Camp Noah</h1>
+    <p>[Write a short slogan about your camp here, e.g. “Adventure Awaits Under the Stars!”]</p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Book Now</button>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="content-section">
+    <h2>About Us</h2>
+    <p>[Write what the camp offers here — e.g. “Camp Noah is a fun, family-friendly destination with adventure activities, team-building events, and unforgettable nature experiences.”]</p>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="gallery" class="content-section gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="blank1.jpg" alt="[Add image description here]" />
+      <img src="blank2.jpg" alt="[Add image description here]" />
+      <img src="blank3.jpg" alt="[Add image description here]" />
+      <img src="blank4.jpg" alt="[Add image description here]" />
+      <!-- Add more images as needed -->
+    </div>
+  </section>
+
+  <!-- RATES SECTION -->
+  <section id="rates" class="content-section">
+    <h2>Rates & Accommodation</h2>
+    <p>[Add your pricing details here. Example: “Cabins – R1200 per night. Camping – R400 per night per person. Group discounts available.”]</p>
+    <table class="rates-table">
+      <tr><th>Accommodation</th><th>Rate (per night)</th></tr>
+      <tr><td>Cabin</td><td>[R1200]</td></tr>
+      <tr><td>Camping Spot</td><td>[R400]</td></tr>
+      <tr><td>Group Booking</td><td>[Contact us for special rates]</td></tr>
+    </table>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="content-section contact">
+    <h2>Contact & Bookings</h2>
+    <p>Have a question or ready to book? Reach us below!</p>
+
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message or Booking Request" required></textarea>
+      <button type="submit">Send Email</button>
+    </form>
+
+    <div class="socials">
+      <p>Call us: <a href="tel:[Your Number]">[Your Number]</a></p>
+      <p>Email: <a href="mailto:[Your Email]">[Your Email]</a></p>
+      <p>Instagram: <a href="[Instagram Link]">@campnoah</a></p>
+      <p>TikTok: <a href="[TikTok Link]">@campnoah</a></p>
+    </div>
+  </section>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button id="scrollTopBtn">⬆</button>
+
+  <footer>
+    <p>© 2025 Camp Noah. All rights reserved.</p>
+  </footer>
+</body>
+</html>
